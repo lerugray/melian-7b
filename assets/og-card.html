@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    width: 1200px;
+    height: 630px;
+    overflow: hidden;
+    background: #0d0b09;
+    font-family: 'Courier New', monospace;
+    position: relative;
+  }
+  .grain {
+    position: absolute;
+    inset: 0;
+    z-index: 10;
+    pointer-events: none;
+    opacity: 0.04;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+  }
+  .top-rule {
+    width: 100%;
+    height: 5px;
+    background: repeating-linear-gradient(
+      90deg,
+      #8b6914 0px, #8b6914 3px,
+      transparent 3px, transparent 8px,
+      #2a1f08 8px, #2a1f08 9px,
+      transparent 9px, transparent 18px
+    );
+  }
+  .inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 590px;
+    padding: 0 80px;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+  }
+  .crumb {
+    font-size: 13px;
+    letter-spacing: 0.18em;
+    color: #5a4a38;
+    text-transform: uppercase;
+    margin-bottom: 28px;
+  }
+  .name {
+    font-size: 82px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    color: #e8dfc8;
+    line-height: 1;
+    margin-bottom: 18px;
+    text-shadow: 0 0 80px rgba(201,162,39,0.28), 0 0 30px rgba(201,162,39,0.12);
+  }
+  .epithet {
+    font-size: 18px;
+    letter-spacing: 0.09em;
+    color: #d4a86a;
+    font-style: italic;
+    margin-bottom: 34px;
+  }
+  .rule {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    width: 640px;
+    margin-bottom: 34px;
+  }
+  .rule-line {
+    flex: 1;
+    height: 1px;
+    background: #2a1f08;
+  }
+  .ornament {
+    color: #d4a86a;
+    font-size: 12px;
+    letter-spacing: 0.14em;
+    white-space: nowrap;
+  }
+  .tagline {
+    font-size: 15px;
+    color: #a89880;
+    letter-spacing: 0.05em;
+    line-height: 1.7;
+    max-width: 700px;
+  }
+  .footer {
+    position: absolute;
+    bottom: 28px;
+    left: 0; right: 0;
+    text-align: center;
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    color: #5a4a38;
+    text-transform: uppercase;
+    z-index: 1;
+  }
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<div class="top-rule"></div>
+<div class="inner">
+  <div class="crumb">Part of The Elect, a one-person voice lab</div>
+  <div class="name">MELIAN</div>
+  <div class="epithet">Thucydides (c. 460&ndash;400 BC) &middot; 7B voice model &middot; Crawley 1874 &middot; GGUF Q5_K_M</div>
+  <div class="rule">
+    <div class="rule-line"></div>
+    <div class="ornament">&#x25A0; THE STRONG DO WHAT THEY CAN &#x25A0;</div>
+    <div class="rule-line"></div>
+  </div>
+  <div class="tagline">
+    Athenian general, exile, historian of the Peloponnesian War. Austere analytical register.<br>
+    Corpus: 936 passages / ~203k words. Richard Crawley, 1874. Public domain.
+  </div>
+</div>
+<div class="footer">&#x25A0; lerugray.github.io/melian-7b &middot; CC-BY-NC-4.0 &#x25A0;</div>
+</body>
+</html>

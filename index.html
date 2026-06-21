@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MELIAN — Thucydides (7B voice model)</title>
+<meta name="description" content="Thucydides (c. 460&ndash;400 BC) in seven billion parameters. Athenian general, exile, historian of the Peloponnesian War. Austere analytical register, Crawley 1874 cadence. 936 passages / ~203k words. Free. Qwen2.5-7B. CC-BY-NC-4.0.">
+
+<link rel="canonical" href="https://lerugray.github.io/melian-7b/">
+
+<!-- Open Graph -->
+<meta property="og:type"        content="website">
+<meta property="og:url"         content="https://lerugray.github.io/melian-7b/">
+<meta property="og:title"       content="MELIAN">
+<meta property="og:description" content="Thucydides in seven billion parameters. Athenian general, exile, historian of the Peloponnesian War, founder of political realism. Austere analytical register, Crawley 1874 cadence. Free, non-commercial. Runs locally via Ollama.">
+<meta property="og:image" content="https://lerugray.github.io/melian-7b/assets/og-image.png">
+<meta property="og:image:secure_url" content="https://lerugray.github.io/melian-7b/assets/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MELIAN — Thucydides (7B voice model)">
+
+<!-- Twitter -->
+<meta name="twitter:card"        content="summary_large_image">
+<meta name="twitter:url"         content="https://lerugray.github.io/melian-7b/">
+<meta name="twitter:title"       content="MELIAN">
+<meta name="twitter:description" content="Thucydides in seven billion parameters. Austere analytical register, Crawley 1874. The strong do what they can and the weak suffer what they must. Free. Runs locally via Ollama.">
+<meta name="twitter:image" content="https://lerugray.github.io/melian-7b/assets/og-image.png">
+
+<link rel="stylesheet" href="./styles.css?v=1">
+</head>
+<body>
+
+<div class="starfield" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="void-rule-top" aria-hidden="true"></div>
+  <div class="void-rule-thin" aria-hidden="true"></div>
+
+  <div class="header-inner">
+    <span class="lab-crumb">
+      Part of <a href="https://lerugray.github.io/the-elect/" target="_blank" rel="noopener">The Elect</a>, a one-person voice lab
+    </span>
+
+    <h1 class="persona-title">MELIAN</h1>
+
+    <span class="persona-epithet">Thucydides (c.&thinsp;460&ndash;400 BC) &middot; Athenian general &middot; exile &middot; historian of the Peloponnesian War</span>
+    <span class="persona-register">austere analytical register &middot; Crawley 1874 cadence &middot; founder of political realism</span>
+
+    <div class="header-void-rule" aria-hidden="true">
+      <span class="void-line"></span>
+      <span class="void-ornament">&#x25A0; THE STRONG DO WHAT THEY CAN AND THE WEAK SUFFER WHAT THEY MUST &#x25A0;</span>
+      <span class="void-line"></span>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- PORTRAIT + CAPTION -->
+  <section class="portrait-section">
+    <div class="container">
+      <div class="portrait-grid">
+
+        <div class="portrait-frame" aria-label="ASCII portrait">
+          <pre class="ascii-portrait" aria-hidden="true" id="asciiPortrait"></pre>
+        </div>
+
+        <div class="portrait-caption">
+          <span class="caption-tag">&#9654; VOICE MODEL / MELIAN</span>
+          <p class="caption-lead">
+            The historian who commanded a fleet, lost a city, and spent twenty years
+            in exile writing down what he had seen: a possession for all time.
+            Not doctrine, not consolation, not biography. The cold methodical search
+            for the truest cause beneath the stated pretexts of war.
+          </p>
+          <p class="caption-meta">
+            Fine-tuned on Crawley's 1874 translation of the <em>History of the
+            Peloponnesian War</em> (Project Gutenberg #7142). 936 passages,
+            ~203k words. One translation only, by design. Public domain throughout.
+          </p>
+          <div class="link-grid" style="margin-top:0.5rem;">
+            <a href="https://huggingface.co/lerugray/melian-7b" class="link-btn" target="_blank" rel="noopener">
+              <span class="link-icon">&#8967;</span> Weights on Hugging Face
+            </a>
+            <a href="https://github.com/lerugray/melian-7b" class="link-btn secondary" target="_blank" rel="noopener">
+              <span class="link-icon">&#8967;</span> Repo on GitHub
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY IT EXISTS -->
+  <section class="oracle-section" style="padding-bottom:2rem;">
+    <div class="container">
+      <h2 class="section-heading">
+        <span class="heading-rule"></span>
+        <span>WAR MADE INEVITABLE</span>
+        <span class="heading-rule"></span>
+      </h2>
+      <p class="section-sub">
+        The growth of the power of Athens, and the alarm which this inspired in Lacedaemon, made war inevitable.
+      </p>
+
+      <div style="border:1px solid var(--red-dim); background:var(--bg-card); padding:1.5rem; margin-bottom:2.5rem;">
+        <div style="font-size:0.72rem; letter-spacing:0.15em; color:var(--red-text); text-transform:uppercase; margin-bottom:0.75rem;">&#x25B6; THE CONCEIT</div>
+        <p style="font-size:0.88rem; color:var(--text-dim); line-height:1.85;">
+          Thucydides is the first to insist on finding the truest cause rather than accepting the stated pretext.
+          Cities go to war over Corcyra or Potidaea; the truest cause is always something else. He names it:
+          the growth of power and the fear this inspires. The Melian Dialogue is his coldest proof of the
+          principle: the strong do what they can and the weak suffer what they must. He does not break
+          character to soften it. He records.
+        </p>
+        <p style="font-size:0.88rem; color:var(--text-dim); line-height:1.85; margin-top:0.85rem;">
+          This model puts a visitor in front of him and lets him answer in his own register:
+          the petitioner/inquirer frame from the <code>Modelfile</code>. His voice is
+          Crawley's English of 1874, learned from 936 passages of the historian's own narration and
+          the speeches he reports. No modern commentary goes in.
+        </p>
+        <code style="display:block; margin-top:1rem; font-size:0.75rem; color:var(--red-text); background:rgba(0,0,0,0.4); padding:0.5rem 0.7rem;">ollama run melian "Why do wars begin?"</code>
+      </div>
+
+      <div style="border:1px solid var(--red-dim); background:var(--bg-card); padding:1.5rem;">
+        <div style="font-size:0.72rem; letter-spacing:0.15em; color:var(--red-text); text-transform:uppercase; margin-bottom:0.75rem;">&#x25B6; THE CODENAME</div>
+        <p style="font-size:0.88rem; color:var(--text-dim); line-height:1.85;">
+          The model is named for the Melian Dialogue, Book V of the <em>History</em>: the siege of Melos,
+          the Athenians' cold argument to the Melians that justice is a word for equals and power is
+          the only law between unequals. Thucydides records it without comment. He does not tell you
+          whether Athens was right. The Melians were killed or enslaved. The Athenians then sailed to
+          Sicily and lost everything.
+        </p>
+        <p style="font-size:0.88rem; color:var(--text-dim); line-height:1.85; margin-top:0.85rem;">
+          Part of <a href="https://lerugray.github.io/the-elect/" target="_blank" rel="noopener" style="color:var(--red-text); text-decoration:none;">The Elect</a>:
+          a small fleet of public-domain historical-voice models that run locally, free, on consumer hardware.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TERMINAL — SAMPLE OUTPUTS -->
+  <section class="oracle-section">
+    <div class="container">
+      <h2 class="section-heading">
+        <span class="heading-rule"></span>
+        <span>VOICE SAMPLES</span>
+        <span class="heading-rule"></span>
+      </h2>
+      <p class="section-sub">Real generations. Navigate with arrows or keyboard.</p>
+
+      <div class="oracle-terminal" id="oracleTerminal">
+        <div class="terminal-bar">
+          <span class="terminal-label">MELIAN &middot; melian:latest</span>
+          <div class="terminal-nav">
+            <button class="nav-btn" id="prevBtn" aria-label="Previous answer">&#9664;</button>
+            <span class="oracle-counter" id="oracleCounter">1 / 7</span>
+            <button class="nav-btn" id="nextBtn" aria-label="Next answer">&#9654;</button>
+          </div>
+        </div>
+        <div class="oracle-body">
+          <div class="oracle-prompt" id="oraclePrompt">
+            What is the truest cause of the Peloponnesian War?
+          </div>
+          <div class="oracle-text" id="oracleText">
+            The stated reasons &mdash; rules, rightful place &mdash; are the speeches men make when they seek to clothe necessity in honour. The truest cause, which both sides keep most out of sight, is this: the rapid accretion of power by one state, and the deep unease this implants in the other that long held the mastery.<span class="oracle-cursor" aria-hidden="true"></span>
+          </div>
+        </div>
+        <button class="oracle-advance" id="advanceBtn">NEXT ANSWER &rarr;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- DISCLAIMER -->
+  <div class="accuracy-note">
+    <div class="container">
+      <p class="accuracy-note-text">A small language model speaks here. It confabulates freely: citations, dates, names of generals, outcomes of battles. Read it for the register, not the record. Do not trust any specific fact it produces.</p>
+      <div class="persona-disclaimer">
+        <p><strong>A voice, not a historian. Not the actual words of Thucydides and not authoritative on the Peloponnesian War or anything else.</strong> It imitates the Crawley-1874 cadence of the <em>History</em>. Nothing more. It fabricates freely; it will produce false dates, false outcomes, false citations, while holding the register with complete confidence. Nothing it generates should be treated as historical fact.</p>
+        <p>This model will speak in the analytical register on anything you hand it. <span class="warn">It will confabulate with the assurance of a man who was there, and never break character to caution you.</span> <strong>Nothing it says is scholarship, historical advice, or the actual record.</strong> It exists as a voice instrument: a rendering of a register, not an oracle.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="about-section">
+    <div class="container">
+      <h2 class="section-heading">
+        <span class="heading-rule"></span>
+        <span>WHAT IT IS</span>
+        <span class="heading-rule"></span>
+      </h2>
+
+      <div class="about-grid">
+        <div class="about-body">
+          <p class="lead">
+            MELIAN is a 7B language model fine-tuned to speak in the register of Thucydides:
+            the austere analytical first-person voice of the Athenian general and historian
+            who wrote the <em>History of the Peloponnesian War</em> as a possession for all time.
+            Cold logic, methodical cause-finding, no consolation. It runs locally via
+            <a href="https://ollama.com" target="_blank" rel="noopener">Ollama</a>.
+            No cloud. No API. No subscription.
+          </p>
+          <p>
+            The corpus is ~203k words across 936 passages, built from one source only:
+            Richard Crawley's 1874 translation of the <em>History of the Peloponnesian War</em>
+            (Project Gutenberg #7142). One translation by design: the model learns the translator's
+            English as much as the author's voice, and mixing Crawley with Jowett or Hobbes would
+            muddy the register. The corpus is Thucydides' own narration and the speeches he
+            reports; no modern commentary or secondary material goes into training.
+          </p>
+          <p>
+            The stop tokens in the <code>Modelfile</code> are load-bearing. Without them the
+            model drifts from first-person voice into third-person biography and book-and-chapter
+            citations. The stops cut at the drift and hold the voice.
+          </p>
+          <p class="about-footnote">
+            Licensed <code>CC-BY-NC-4.0</code>. All source material public domain
+            (ancient author; Crawley translation 1874). Weights released for non-commercial use.
+            Part of <a href="https://lerugray.github.io/the-elect/" target="_blank" rel="noopener">The Elect</a>
+            voice lab. Ray Weiss.
+          </p>
+        </div>
+
+        <div class="about-stats">
+          <div class="stat-item">
+            <span class="stat-num">7B</span>
+            <span class="stat-label">parameters</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true">&mdash;</div>
+          <div class="stat-item">
+            <span class="stat-num">936</span>
+            <span class="stat-label">corpus passages</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true">&mdash;</div>
+          <div class="stat-item">
+            <span class="stat-num">~203k</span>
+            <span class="stat-label">words of Crawley</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true">&mdash;</div>
+          <div class="stat-item">
+            <span class="stat-num">local</span>
+            <span class="stat-label">runs on your iron</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true">&mdash;</div>
+          <div class="stat-item">
+            <span class="stat-num">free</span>
+            <span class="stat-label">CC-BY-NC-4.0</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LINKS -->
+  <section class="links-section">
+    <div class="container">
+      <h2 class="section-heading">
+        <span class="heading-rule"></span>
+        <span>OBTAIN &amp; RUN</span>
+        <span class="heading-rule"></span>
+      </h2>
+
+      <div class="link-grid">
+        <a href="https://huggingface.co/lerugray/melian-7b" class="link-btn" target="_blank" rel="noopener">
+          <span class="link-icon">&#8967;</span> Weights on Hugging Face
+        </a>
+        <a href="https://github.com/lerugray/melian-7b" class="link-btn secondary" target="_blank" rel="noopener">
+          <span class="link-icon">&#8967;</span> GitHub repo
+        </a>
+        <a href="https://lerugray.github.io/the-elect/console/" class="link-btn secondary" target="_blank" rel="noopener">
+          <span class="link-icon">&#x25A0;</span> Live on The Elect console
+        </a>
+        <a href="https://lerugray.github.io/the-elect/" class="link-btn elect" target="_blank" rel="noopener">
+          <span class="link-icon">&#x25A0;</span> The Elect: voice lab
+        </a>
+      </div>
+
+      <p class="license-note">
+        License: <code>CC-BY-NC-4.0</code>. All source material public domain; weights released for non-commercial use.
+        Attribution: Ray Weiss / The Elect.
+      </p>
+    </div>
+  </section>
+
+  <!-- METHOD -->
+  <section class="method-section">
+    <div class="container">
+      <h2 class="section-heading">
+        <span class="heading-rule"></span>
+        <span>HOW IT WAS MADE</span>
+        <span class="heading-rule"></span>
+      </h2>
+
+      <div class="method-inner">
+        <div class="method-rows">
+          <div class="method-step">
+            <div class="step-num">01</div>
+            <div class="step-title">BASE MODEL</div>
+            <p>Qwen2.5-7B-Instruct: a 7B instruction-tuned base with strong
+            instruction-following and a small footprint that makes local inference
+            possible on consumer hardware. Full fine-tune, completion format.</p>
+          </div>
+          <div class="method-step">
+            <div class="step-num">02</div>
+            <div class="step-title">CORPUS</div>
+            <p>Richard Crawley's 1874 translation of the <em>History of the
+            Peloponnesian War</em> (Project Gutenberg #7142): 936 passages,
+            ~203k words after headings and Gutenberg apparatus are stripped.
+            One translation only, all public domain. Thucydides' narration and
+            reported speeches; no secondary material.</p>
+          </div>
+          <div class="method-step">
+            <div class="step-num">03</div>
+            <div class="step-title">DEPLOYMENT</div>
+            <p>Quantized to GGUF (Q5_K_M) for local inference via Ollama.
+            Petitioner/inquirer frame: the model answers as Thucydides in his
+            own first person. Stop tokens cut third-person drift back into
+            biography and citation apparatus.
+            <code>ollama create melian -f Modelfile.melian</code></p>
+          </div>
+        </div>
+        <div class="method-stack">
+          <span class="stack-label">Stack</span>
+          <div class="stack-items">
+            <span class="stack-item">Qwen2.5-7B</span>
+            <span class="stack-item">full fine-tune</span>
+            <span class="stack-item">Unsloth</span>
+            <span class="stack-item">Ollama</span>
+            <span class="stack-item">GGUF Q5_K_M</span>
+            <span class="stack-sep">&middot;</span>
+            <span class="stack-withheld">corpus: Crawley 1874 / PG #7142</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-sigil">&#x25A0; THE ELECT &#x25A0;</div>
+      <p class="footer-dedication" style="font-style:italic;letter-spacing:0.05em;margin:0.7rem 0 0.2rem;color:var(--red-text,#c4a87a)">Dedicated to my grandparents, Raymond &amp; Jean Liberto.</p>
+      <p class="footer-note">
+        A voice, not a historian. MELIAN fabricates freely; nothing it generates is
+        factually reliable, historically authoritative, or the actual words of Thucydides.
+        Crawley 1874 cadence only. Do not act on anything it produces.
+      </p>
+      <div class="footer-links">
+        <a href="https://lerugray.github.io/the-elect/" class="footer-link" target="_blank" rel="noopener">The Elect</a>
+        <span class="footer-sep">&middot;</span>
+        <a href="https://huggingface.co/lerugray/melian-7b" class="footer-link" target="_blank" rel="noopener">Hugging Face</a>
+        <span class="footer-sep">&middot;</span>
+        <a href="https://github.com/lerugray/melian-7b" class="footer-link" target="_blank" rel="noopener">GitHub</a>
+        <span class="footer-sep">&middot;</span>
+        <span class="footer-link" style="color:var(--text-muted)">CC-BY-NC-4.0</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Answer player
+// Loads from assets/samples.json; falls back to 2 inline entries
+
+const INLINE_ORACLES = [
+  {
+    prompt: "What is the truest cause of the Peloponnesian War?",
+    text: "The stated reasons — rules, rightful place — are the speeches men make when they seek to clothe necessity in honour. The truest cause, which both sides keep most out of sight, is this: the rapid accretion of power by one state, and the deep unease this implants in the other that long held the mastery."
+  },
+  {
+    prompt: "What did the Athenians say to the Melians, and were they right?",
+    text: "At Melos, the Athenians made the matter plain: those they leave untouched become their enemies no less than those who act against them, because empire cannot permit an independent will to exist within its reach. I record this not as praise of the Athenians but as the permanent condition of things: the strong do what they can; the weak suffer what they must."
+  }
+];
+
+let oracles = [...INLINE_ORACLES];
+let currentIndex = 0;
+
+const promptEl  = document.getElementById('oraclePrompt');
+const textEl    = document.getElementById('oracleText');
+const counterEl = document.getElementById('oracleCounter');
+const prevBtn   = document.getElementById('prevBtn');
+const nextBtn   = document.getElementById('nextBtn');
+const advanceBtn = document.getElementById('advanceBtn');
+
+function updateCounter() {
+  counterEl.textContent = (currentIndex + 1) + ' / ' + oracles.length;
+}
+
+function escapeHtml(str) {
+  return str
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/\n\n/g, '<br><br>');
+}
+
+function showOracle(idx) {
+  var o = oracles[idx];
+  textEl.classList.add('fading');
+  setTimeout(function() {
+    promptEl.textContent = o.prompt;
+    textEl.innerHTML = escapeHtml(o.text) +
+      '<span class="oracle-cursor" aria-hidden="true"></span>';
+    textEl.classList.remove('fading');
+    updateCounter();
+  }, 240);
+}
+
+prevBtn.addEventListener('click', function() {
+  currentIndex = (currentIndex - 1 + oracles.length) % oracles.length;
+  showOracle(currentIndex);
+});
+
+nextBtn.addEventListener('click', function() {
+  currentIndex = (currentIndex + 1) % oracles.length;
+  showOracle(currentIndex);
+});
+
+advanceBtn.addEventListener('click', function() {
+  currentIndex = (currentIndex + 1) % oracles.length;
+  showOracle(currentIndex);
+});
+
+document.addEventListener('keydown', function(e) {
+  if (e.key === 'ArrowRight') nextBtn.click();
+  if (e.key === 'ArrowLeft')  prevBtn.click();
+});
+
+// Load full sample set from JSON
+fetch('./assets/samples.json')
+  .then(function(r) { return r.json(); })
+  .then(function(data) {
+    if (Array.isArray(data) && data.length > 0) {
+      var valid = data.filter(function(d) {
+        return d && d.text && d.text.trim().length > 0 &&
+               d.text.indexOf('[ERR]') === -1;
+      });
+      if (valid.length > 0) {
+        oracles = valid;
+        currentIndex = 0;
+        showOracle(0);
+        updateCounter();
+      }
+    }
+  })
+  .catch(function() { /* offline / file:// -- use inline fallback silently */ });
+
+// Init
+updateCounter();
+
+// ASCII portrait -- load from assets file
+fetch('./assets/melian-ascii.txt')
+  .then(function(r) { return r.text(); })
+  .then(function(txt) {
+    document.getElementById('asciiPortrait').textContent = txt;
+  })
+  .catch(function() {
+    document.getElementById('asciiPortrait').textContent = '';
+  });
+
+</script>
+
+</body>
+</html>
